@@ -1,0 +1,78 @@
+{
+  "betaFeatures": false,
+  "showDotDirs": false,
+  "showClaudeMd": false,
+  "showImages": false,
+  "sidebarRow": "",
+  "noteToolbar": "",
+  "showHtml": true,
+  "searchSort": "name",
+  "language": "auto",
+  "folderIcon": "folder",
+  "untitledName": "first-line",
+  "noteFolder": "",
+  "importFolder": "",
+  "archiveFolder": ".archive",
+  "captureFolder": "Inbox",
+  "attachmentFolder": ".media",
+  "dateFormat": "",
+  "commitMessageFormat": "",
+  "defaultTemplate": "",
+  "dailyNotePath": "",
+  "dailyNoteTemplate": "",
+  "noteFont": "system",
+  "interfaceFont": "system",
+  "codeFont": "system",
+  "noteFontSize": 16,
+  "noteLineHeight": 170,
+  "noteWidth": 100,
+  "backgroundImage": "",
+  "backgroundVeil": 72,
+  "publicReadonly": false,
+  "autosaveDelayMs": 5000,
+  "readAfterSave": true,
+  "historyLayout": "vertical",
+  "disabledMarkdownFeatures": [],
+  "propertyKeys": [
+    {
+      "key": "title",
+      "kind": "text"
+    },
+    {
+      "key": "tags",
+      "kind": "list"
+    },
+    {
+      "key": "aliases",
+      "kind": "list"
+    },
+    {
+      "key": "type",
+      "kind": "text"
+    },
+    {
+      "key": "status",
+      "kind": "text"
+    },
+    {
+      "key": "icon",
+      "kind": "text"
+    },
+    {
+      "key": "color",
+      "kind": "choice",
+      "choices": [
+        "red",
+        "orange",
+        "yellow",
+        "green",
+        "teal",
+        "blue",
+        "purple",
+        "pink",
+        "brown",
+        "gray"
+      ]
+    }
+  ]
+}
